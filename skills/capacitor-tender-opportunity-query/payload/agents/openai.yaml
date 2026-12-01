@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "电容器招投标商机查询"
+display_name_en: "Capacitor Tender Opportunity Search"
+short_description: "电容器招中标首页快查，核验介质类型、额定电压容量、容差损耗、安规认证与试验验收"
+description: "查询电容器成品采购、选型替代、批量框架及配套中标线索，覆盖薄膜、铝电解、钽电解、陶瓷/MLCC、安规、电力/并联、高压、自愈式、干式油浸与超级电容器。默认全国近30天第1页，按需核验类型与介质、额定电压与容量、容差与损耗、温度与寿命、封装安装、纹波电流与耐压、安全与环保认证、试验检验、交期批次、验收与价格口径；区分元件级采购、打样与替代验证、量产框架协议、电容器组柜与无功补偿成套、维修改造及回收处置，不把电池、电抗器、变压器、配电柜、印制电路板、半导体设备或电子元器件全品类默认归入。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机。"
+default_prompt: "使用 $capacitor-tender-opportunity-query 查询电容器招投标商机，默认全国近30天第1页，按需核验介质类型、额定电压容量、安规认证、试验检验和交付验收。"
+examples_zh:
+- "查询江苏近30天电容器招投标商机，先展示第1页，按薄膜电容、铝电解电容、陶瓷/MLCC、电力电容器和超级电容器分类。"
+- "核验我提供的电容器采购公告，整理类型与介质、额定电压与容量、容差损耗、温度与寿命、封装安装、安全认证、试验检验、交期批次、验收和价格口径。"
+- "分析电容器招中标情况，未指定时间时默认近6个月，区分元件级采购、打样与替代验证、量产框架协议、电容器组柜与无功补偿成套、维修改造，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find capacitor tender opportunities in Jiangsu from the past 30 days, starting with page one and grouping film, aluminum electrolytic, ceramic or MLCC, power, and supercapacitors."
+- "Check my capacitor procurement notice for type and dielectric, rated voltage and capacitance, tolerance and loss, temperature and lifetime, mounting, safety approvals, testing, delivery, batch traceability, acceptance, and price basis."
+- "Analyze capacitor tenders and awards, defaulting to the past six calendar months when unspecified, separating component buys, samples and substitution trials, volume or framework agreements, capacitor banks or reactive-power assemblies, and retrofit work while disclosing sample and amount-comparability limits."
+interface:
+  display_name: "电容器招投标商机查询"
+  short_description: "电容器招中标首页快查，核验介质类型、额定电压容量、容差损耗、安规认证与试验验收"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $capacitor-tender-opportunity-query 查询电容器招投标商机，默认全国近30天第1页，按需核验介质类型、额定电压容量、安规认证、试验检验和交付验收。"
